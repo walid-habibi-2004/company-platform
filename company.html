@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Company Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav nav-modern">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">T5<span class="dot">.</span></a>
+      <nav>
+        <a class="active" href="index.html">Home</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="add-company.html">Add Company</a>
+        <a href="add-user.html">Add User</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container company-page">
+    <a class="back" href="index.html">← Back to results</a>
+
+    <article class="card detail-card" id="company-detail">
+      <div class="company-header">
+        <img id="company-logo" class="logo-placeholder" src="https://via.placeholder.com/64" alt="logo">
+        <div>
+          <h2 id="company-name">Company Name</h2>
+          <div class="meta"><span id="company-sector">Sector</span> • <span id="company-country">Country</span></div>
+          <div id="company-sector-tag"></div>
+        </div>
+      </div>
+
+      <p id="company-desc" class="lead"></p>
+
+      <section>
+        <h3>Company Snapshot</h3>
+        <ul class="list">
+          <li><strong>Industry:</strong> <span id="company-industry">-</span></li>
+          <li><strong>Location:</strong> <span id="company-location">-</span></li>
+          <li><strong>Market:</strong> <span id="company-market">-</span></li>
+          <li><strong>Rating:</strong> <span id="company-rating">-</span></li>
+          <li><strong>Recommendation Price:</strong> <span id="company-price">-</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Latest News</h3>
+        <ul id="company-news" class="list"></ul>
+      </section>
+
+      <section>
+        <h3>Potential Business Needs</h3>
+        <ul id="company-needs" class="list"></ul>
+      </section>
+
+      <div class="actions">
+        <a id="buy-rec" class="btn primary" href="#">Download PDF</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© T5</div>
+  </footer>
+
+  <!-- Chat Bot Panel -->
+  <div id="chat-bot">
+    <div id="chat-toggle" class="chat-toggle">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2C6.48 2 2 6.48 2 12c0 1.54.36 3.05 1.05 4.42L2 22l5.58-1.05C9.95 21.64 11.46 22 13 22h7c1.1 0 2-.9 2-2V12c0-5.52-4.48-10-10-10z" fill="white"/>
+      </svg>
+    </div>
+    <div id="chat-panel" class="chat-panel">
+      <div class="chat-header">
+        <h4>Support Chat</h4>
+        <button id="chat-close">&times;</button>
+      </div>
+      <div id="chat-messages" class="chat-messages">
+        <div class="message bot">Hi! How can I help you today?</div>
+      </div>
+      <div class="chat-input">
+        <input type="text" id="chat-input-field" placeholder="Type your message...">
+        <button id="chat-send">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

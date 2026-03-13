@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pricing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav nav-modern">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">T5<span class="dot">.</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a class="active" href="pricing.html">Pricing</a>
+        <a href="add-company.html">Add Company</a>
+        <a href="add-user.html">Add User</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Pricing & Packs</h1>
+      <p class="lead">Choose a pack or buy recommendations individually.</p>
+    </section>
+
+    <section class="grid pricing-grid">
+      <div class="card price-card">
+        <h3>Freemium</h3>
+        <div class="price">Free</div>
+        <p>7-day trial • basic discovery features</p>
+        <button class="btn">Subscribe</button>
+      </div>
+
+      <div class="card price-card">
+        <h3>Developer Pack</h3>
+        <div class="price">199 MAD / mo</div>
+        <p>API access, 10 recommendations / mo</p>
+        <button class="btn">Subscribe</button>
+      </div>
+
+      <div class="card price-card">
+        <h3>SME Pack</h3>
+        <div class="price">499 MAD / mo</div>
+        <p>Team seats, 50 recommendations / mo</p>
+        <button class="btn">Subscribe</button>
+      </div>
+
+      <div class="card price-card">
+        <h3>Enterprise Pack</h3>
+        <div class="price">Custom</div>
+        <p>Dedicated support, SLAs, large volume</p>
+        <button class="btn">Contact Sales</button>
+      </div>
+    </section>
+
+    <section id="recommendations" class="card rec-card">
+      <h2>Recommendation Purchase</h2>
+      <p>Buy recommendations on-demand.</p>
+      <div class="rec-options">
+        <div class="card small">
+          <h4>1 Recommendation</h4>
+          <div class="price">800 MAD</div>
+          <button class="btn primary">Buy</button>
+        </div>
+        <div class="card small">
+          <h4>5 Recommendations</h4>
+          <div class="price">1500 MAD</div>
+          <button class="btn primary">Buy</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© T5</div>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <!-- Chat Bot Panel -->
+  <div id="chat-bot">
+    <div id="chat-toggle" class="chat-toggle">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2C6.48 2 2 6.48 2 12c0 1.54.36 3.05 1.05 4.42L2 22l5.58-1.05C9.95 21.64 11.46 22 13 22h7c1.1 0 2-.9 2-2V12c0-5.52-4.48-10-10-10z" fill="white"/>
+      </svg>
+    </div>
+    <div id="chat-panel" class="chat-panel">
+      <div class="chat-header">
+        <h4>Support Chat</h4>
+        <button id="chat-close">&times;</button>
+      </div>
+      <div id="chat-messages" class="chat-messages">
+        <div class="message bot">Hi! How can I help you today?</div>
+      </div>
+      <div class="chat-input">
+        <input type="text" id="chat-input-field" placeholder="Type your message...">
+        <button id="chat-send">Send</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

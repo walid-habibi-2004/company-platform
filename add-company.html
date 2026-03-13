@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Add Company</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav nav-modern">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">T5<span class="dot">.</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="pricing.html">Pricing</a>
+        <a class="active" href="add-company.html">Add Company</a>
+        <a href="add-user.html">Add User</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container create-company-page">
+    <section class="card create-company-card">
+      <h1>Create New Company</h1>
+      <p class="create-subtitle">Fill in the company information and publish it to your marketplace list.</p>
+
+      <form id="company-create-form" class="company-form" novalidate>
+        <div class="form-grid">
+          <label>
+            Company Name
+            <input type="text" name="name" placeholder="e.g. Atlas New Materials" required>
+          </label>
+
+          <label>
+            Logo URL
+            <input type="url" name="logo" placeholder="https://example.com/logo.png" required>
+          </label>
+
+          <label>
+            Price (MAD)
+            <input type="number" name="price" min="0" step="1" placeholder="299" required>
+          </label>
+
+          <label>
+            Sector
+            <input type="text" name="sector" placeholder="e.g. Plastics Manufacturing" required>
+          </label>
+
+          <label>
+            Country
+            <input type="text" name="country" placeholder="e.g. Morocco" required>
+          </label>
+
+          <label>
+            Market
+            <select name="market" required>
+              <option value="">Select market type</option>
+              <option value="Private">Private</option>
+              <option value="Public">Public</option>
+            </select>
+          </label>
+        </div>
+
+        <label>
+          Description
+          <textarea name="description" rows="5" placeholder="Write a short company description..." required></textarea>
+        </label>
+
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Create Company</button>
+        </div>
+        <p id="create-company-feedback" class="form-feedback" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© T5</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

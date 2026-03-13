@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Purchase Recommendation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav nav-modern">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">T5<span class="dot">.</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="add-company.html">Add Company</a>
+        <a href="add-user.html">Add User</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container purchase-page">
+    <a class="back" href="javascript:history.back()">← Back</a>
+
+    <article class="card detail-card" id="purchase-detail">
+      <h2>Purchase Recommendation</h2>
+      <div class="company-header">
+        <img id="company-logo" class="logo-placeholder" src="https://via.placeholder.com/64" alt="logo">
+        <div>
+          <h3 id="company-name">Company Name</h3>
+          <div class="meta"><span id="company-sector">Sector</span> • <span id="company-country">Country</span></div>
+        </div>
+      </div>
+
+      <p id="company-desc" class="lead"></p>
+
+      <section class="purchase-options">
+        <h3>Select Purchase Option</h3>
+        <div class="rec-options">
+          <div class="card small option-card" data-quantity="1">
+            <h4>1 Recommendation</h4>
+            <div class="price" id="single-price">$299</div>
+            <button class="btn primary select-btn" data-quantity="1">Select</button>
+          </div>
+          <div class="card small option-card" data-quantity="5">
+            <h4>Bundle: 5 Recommendations</h4>
+            <div class="price" id="bundle-price">$1,195</div>
+            <p class="discount">Save 20%</p>
+            <button class="btn primary select-btn" data-quantity="5">Select</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="actions">
+        <button id="confirm-purchase" class="btn primary" disabled>Confirm Purchase</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© T5</div>
+  </footer>
+
+  <!-- Chat Bot Panel -->
+  <div id="chat-bot">
+    <div id="chat-toggle" class="chat-toggle">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2C6.48 2 2 6.48 2 12c0 1.54.36 3.05 1.05 4.42L2 22l5.58-1.05C9.95 21.64 11.46 22 13 22h7c1.1 0 2-.9 2-2V12c0-5.52-4.48-10-10-10z" fill="white"/>
+      </svg>
+    </div>
+    <div id="chat-panel" class="chat-panel">
+      <div class="chat-header">
+        <h4>Support Chat</h4>
+        <button id="chat-close">&times;</button>
+      </div>
+      <div id="chat-messages" class="chat-messages">
+        <div class="message bot">Hi! How can I help you today?</div>
+      </div>
+      <div class="chat-input">
+        <input type="text" id="chat-input-field" placeholder="Type your message...">
+        <button id="chat-send">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html></content>
+<parameter name="filePath">f:\mwaaaa\geeks\b2b f\purchase.html

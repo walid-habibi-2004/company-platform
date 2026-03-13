@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Add User</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav nav-modern">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">T5<span class="dot">.</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="add-company.html">Add Company</a>
+        <a class="active" href="add-user.html">Add User</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container create-user-page">
+    <section class="card create-user-card">
+      <h1>Create New User</h1>
+      <p class="create-subtitle">Add a new user profile to your platform.</p>
+
+      <form id="user-create-form" class="company-form" novalidate>
+        <div class="form-grid">
+          <label>
+            Full Name
+            <input type="text" name="name" placeholder="e.g. Walid N." required>
+          </label>
+
+          <label>
+            Email
+            <input type="email" name="email" placeholder="name@email.com" required>
+          </label>
+
+          <label>
+            Age
+            <input type="number" name="age" min="1" step="1" placeholder="25" required>
+          </label>
+
+          <label>
+            Phone Number
+            <input type="tel" name="phone" placeholder="+212 6 00 00 00 00" required>
+          </label>
+
+          <label>
+            Country
+            <input type="text" name="country" placeholder="e.g. Morocco" required>
+          </label>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Create User</button>
+        </div>
+        <p id="create-user-feedback" class="form-feedback" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© T5</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
